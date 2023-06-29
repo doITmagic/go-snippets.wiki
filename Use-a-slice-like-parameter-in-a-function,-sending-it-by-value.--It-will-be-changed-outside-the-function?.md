@@ -29,12 +29,12 @@ func receiveSliceByValue(s []int) {
 
   ```
 
-### ok, but why?
+***ok, but why?*** <br/>
   Because a slice is a reference type. <br/>
   To be more clear, we are sending the slice by value, but the copied slice point to the same address of the first element of the copied slice. <br/>
   So, if we change the value of the slice in the function, we are changing the value of the slice in the main function, because both slices point to the same array address. <br/>
 
-### One solution, copy it, change the copied and return it
+***One solution, copy it, change the copied and return it***
 
   If we want to send a slice by value we need to create a new slice and copy the values of the original slice.
   ```go
