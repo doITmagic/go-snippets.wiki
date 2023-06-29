@@ -61,4 +61,6 @@ fmt.Printf("Slice1 len: %d", len(slice1), cap(slice1))
 ```
 It is clearly visible that the capacity of ___slice1___ is 10 elements.
 
-I have used this effect to create a package that checks if two slices have the same underlying array. You can find it at https://github.com/doITmagic/go-snippets/tree/main/slices.
+I have used this effect to create a package that checks if two slices have the same underlying array. You can find it at https://github.com/doITmagic/go-snippets/tree/main/slices. <br/>
+
+This package  have a limitation, if the slice is creating from an array or slice using ":" operator, in case it is use the second ":" time the operator like ___initialSlice[1:4:3]___ (where 3 is the capacity) the function will return false because the capacity of the slice is different from the capacity of the initial slice or array
